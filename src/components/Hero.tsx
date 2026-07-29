@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Linkedin, Mail, Briefcase } from "lucide-react";
-import portrait from "@/assets/eunice-portrait.png.asset.json";
+import portrait from "@/assets/eunice-portrait.png";
 import { profile } from "@/lib/resume";
 import { Reveal } from "./Reveal";
 import { Ripple } from "./Ripple";
@@ -73,7 +73,7 @@ export function Hero() {
             <div className="hex-frame animate-drift absolute inset-0 bg-[image:var(--gradient-primary)] opacity-90" />
             <div className="hex-frame absolute inset-[6px] overflow-hidden bg-surface-2">
               <img
-                src={portrait.url}
+                src={portrait}
                 alt={`${profile.name}, ${profile.role}`}
                 className="h-full w-full object-cover object-top saturate-[0.9]"
               />
