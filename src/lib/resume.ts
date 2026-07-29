@@ -1,6 +1,6 @@
-import contractShot from "@/assets/contract-generator.png.asset.json";
-import rssShot from "@/assets/rss-social-generator.png.asset.json";
-import zapierShot from "@/assets/lead-capture-zapier.png.asset.json";
+import contractShot from "@/assets/contract-generator.png";
+import rssShot from "@/assets/rss-social-generator.png";
+import zapierShot from "@/assets/lead-capture-zapier.png";
 
 export const profile = {
   name: "Ida Eunice Lira",
@@ -139,20 +139,20 @@ export const projects = [
     platform: "Make.com",
     body: 'Built a workflow that triggers off a HubSpot CRM deal moving to "Proposal Sent" and automatically generates the contract.',
     stack: ["Webhooks", "HubSpot CRM", "Google Docs", "Slack", "HTTP / LLM"],
-    image: contractShot.url,
+    image: contractShot,
   },
   {
     title: "RSS-to-Social Content Generator",
     platform: "Make.com",
     body: "Built an automation that pulls new articles from TechCrunch's RSS feed and generates ready-to-post content for X and LinkedIn.",
     stack: ["RSS", "Google Sheets", "AI drafting", "Telegram"],
-    image: rssShot.url,
+    image: rssShot,
   },
   {
     title: "Lead Capture Pipeline",
     platform: "Zapier",
     body: "Built and debugged a live workflow routing form submissions into Google Sheets with automatic Gmail notification.",
     stack: ["Google Forms", "HubSpot", "Gmail", "Google Sheets"],
-    image: zapierShot.url,
+    image: zapierShot,
   },
 ];
